@@ -1,0 +1,30 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+Build/
+.swiftpm/
+Package.resolved
+
+# Swift / SPM
+.build/
+Packages/
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace/
+
+# Archives / artifacts
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Secrets
+.env
+.env.*

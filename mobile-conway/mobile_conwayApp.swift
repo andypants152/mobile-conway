@@ -11,7 +11,7 @@ import SwiftUI
 struct mobile_conwayApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ConwayView()
         }
     }
 }
